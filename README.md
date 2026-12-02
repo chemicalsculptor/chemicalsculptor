@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @chemicalsculptor
-- 👀 I’m interested in Ethical Hacking and Cybersecurity
-- 🌱 I’m currently learning Cybersecurity and Web Development
-- 💞️ I’m looking to collaborate on beginner friendly projects on HTML and CSS
-- 📫 Reach me through LinkedIn - https://linkedin.com/in/rupam-garai-b439a2291
+- 👀 I’m interested in "INTERESTS"
+- 🌱 I’m currently learning "SKILLS"
+- 💞️ I’m looking to collaborate on beginner friendly projects on "TECHNOLOGY"
+- 📫 Reach me through "SITE" - "LINK"
 
 <!---
 chemicalsculptor/chemicalsculptor is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
